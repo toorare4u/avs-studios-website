@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AVS° STUDIOS — Website
 
-## Getting Started
+Independent creative production studio website built for **AVS° STUDIOS** (Mumbai, Maharashtra, India).
 
-First, run the development server:
+> *"Every frame has a purpose."*
+
+## Stack
+
+- **Next.js 16** (App Router, Turbopack)
+- **React 19** & **TypeScript**
+- **Tailwind CSS v4**
+- **Framer Motion** (`<MotionConfig reducedMotion="user">`)
+- **Fonts**: `Space Grotesk`, `Instrument Serif`, `IBM Plex Mono` (`next/font/google`)
+
+## Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # Local development at http://localhost:3000
+npm run lint     # ESLint checks
+npm run build    # Production build
+npm start        # Run production server
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing Studio Content (No Redesign Needed)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All editable brand data, portfolio projects, services, founder slots, testimonials, and Instagram gallery items live in one file:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **`src/data/studioData.ts`**
 
-## Learn More
+### 1. Replace or Add Portfolio Projects
+- Update `PORTFOLIO_PROJECTS` in `src/data/studioData.ts`.
+- Add images to `public/images/` and reference them as `/images/<filename>.jpg`.
+- Keep `isConcept: true` on any self-initiated or fictional studies (`YUGA`, `RELANCE RITUAL`, `MUMBAI LOCAL`, etc.) so they are never presented as paid client work.
 
-To learn more about Next.js, take a look at the following resources:
+### 2. Add Real Founder Portraits
+No AI-generated portraits are used. Drop genuine portraits into `public/images/founders/`:
+- `/public/images/founders/vedant.jpg`
+- `/public/images/founders/atharva.jpg`
+- `/public/images/founders/sankalp.jpg`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Then update `src/components/Founders.tsx` to render `<Image />` using each founder's `filenameHint`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 3. Add Verified Client Testimonials
+Replace `TESTIMONIAL_SLOTS` in `src/data/studioData.ts` with verified client quotes once collected.
 
-## Deploy on Vercel
+### 4. Connect Instagram (`@the_avstudios`)
+`INSTAGRAM_GALLERY` in `src/data/studioData.ts` is a manually curated editorial gallery (no fake engagement numbers or simulated live API). To automate, connect the official Meta Instagram Graph API or an approved embed.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 5. Connect Contact Form Delivery
+`src/components/ContactForm.tsx` validates enquiries client-side and currently prepares a ready-to-send `mailto:avsstudios10@gmail.com` email draft (plus one-click copy). To deliver emails automatically, add a server API route (e.g. `src/app/api/enquiry/route.ts`) using Resend, Nodemailer, or Formspree and POST from `handleSubmit`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 6. Set Canonical Domain for Open Graph
+Set `NEXT_PUBLIC_SITE_URL` in your hosting environment when deploying live.
