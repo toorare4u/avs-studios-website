@@ -3,6 +3,7 @@ import { Space_Grotesk, Instrument_Serif, IBM_Plex_Mono } from "next/font/google
 import "./globals.css";
 import { MotionProvider } from "@/components/MotionProvider";
 import { STUDIO_INFO } from "@/data/studioData";
+import { assetPath } from "@/lib/assetPath";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
     siteName: "AVS° STUDIOS",
     images: [
       {
-        url: "/images/hero-camera-set.jpg",
+        url: assetPath("/images/hero-camera-set.jpg"),
         width: 1280,
         height: 720,
         alt: "AVS° STUDIOS cinema camera rig and 35mm film rolls on travertine stone",
@@ -76,7 +77,7 @@ export const metadata: Metadata = {
     title: "AVS° STUDIOS — Creative Production.",
     description:
       "Independent creative production studio in Mumbai. Every frame has a purpose.",
-    images: ["/images/hero-camera-set.jpg"],
+    images: [assetPath("/images/hero-camera-set.jpg")],
   },
 };
 

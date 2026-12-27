@@ -1,3 +1,5 @@
+import { assetPath } from "@/lib/assetPath";
+
 export type ProjectCategory =
   | "All"
   | "Photography"
@@ -120,21 +122,21 @@ export const PORTFOLIO_PROJECTS: StudioProject[] = [
       "An architectural still-life study exploring smoked glass, charred cedarwood, and hard directional afternoon light. Conceived to treat fragrance as physical weight and shadow.",
     editorialNote:
       "Fictional campaign study produced internally to demonstrate product art direction, light-shaping, and packaging moodboarding. Not a commissioned client project.",
-    coverImage: "/images/yuga-fragrance.jpg",
+    coverImage: assetPath("/images/yuga-fragrance.jpg"),
     coverAlt:
       "Smoked rectangular glass perfume bottle on volcanic basalt stone against warm cream plaster wall with angled afternoon shadows",
     coverAspect: "portrait",
     layoutSpan: "tall",
     gallery: [
       {
-        src: "/images/yuga-fragrance.jpg",
+        src: assetPath("/images/yuga-fragrance.jpg"),
         alt: "YUGA fragrance bottle resting on black volcanic basalt against warm plaster",
         caption: "Frame 01A — Primary key visual on basalt plinth, hard daylight.",
         frameCode: "YGA-01A",
         aspect: "portrait",
       },
       {
-        src: "/images/yuga-detail.jpg",
+        src: assetPath("/images/yuga-detail.jpg"),
         alt: "Macro amber perfume glass refraction beside charred cedarwood on cotton paper",
         caption: "Frame 02B — Caustic light refraction study with charred cedarwood.",
         frameCode: "YGA-02B",
@@ -162,28 +164,28 @@ export const PORTFOLIO_PROJECTS: StudioProject[] = [
       "Before the rush arrives, the commuter line becomes a study in brushed steel, humid morning shafts, and rain-streaked monsoon twilight. A quiet visual poem to the city we work in.",
     editorialNote:
       "Independent urban storytelling essay and film-look study created by the studio team. Not a paid commercial commission.",
-    coverImage: "/images/mumbai-local.jpg",
+    coverImage: assetPath("/images/mumbai-local.jpg"),
     coverAlt:
       "Empty vintage Mumbai commuter train carriage interior bathed in golden dawn shafts across steel poles and benches",
     coverAspect: "wide",
     layoutSpan: "wide",
     gallery: [
       {
-        src: "/images/mumbai-local.jpg",
+        src: assetPath("/images/mumbai-local.jpg"),
         alt: "Golden dawn light cutting through an empty Mumbai local train carriage",
         caption: "Frame 01A — First light inside empty carriage, natural haze.",
         frameCode: "MML-01A",
         aspect: "wide",
       },
       {
-        src: "/images/mumbai-rain.jpg",
+        src: assetPath("/images/mumbai-rain.jpg"),
         alt: "Rain-streaked train window overlooking wet Mumbai platform under lavender twilight",
         caption: "Frame 02B — Monsoon blue hour through rain-streaked glass.",
         frameCode: "MML-02B",
         aspect: "landscape",
       },
       {
-        src: "/images/mumbai-art-deco.jpg",
+        src: assetPath("/images/mumbai-art-deco.jpg"),
         alt: "Curved pastel Art Deco facade in South Mumbai against calm pale sky",
         caption: "Frame 03C — Surrounding South Mumbai geometry and colour notes.",
         frameCode: "MML-03C",
@@ -211,21 +213,21 @@ export const PORTFOLIO_PROJECTS: StudioProject[] = [
       "Tactile botanical skincare imagery built around pale limestone, shallow water ripples, and calm morning translucency. Focused purely on surface honesty and texture.",
     editorialNote:
       "Fictional skincare campaign study created internally to explore beauty lighting, macro texture work, and minimal product staging. Not client-commissioned work.",
-    coverImage: "/images/relance-skincare.jpg",
+    coverImage: assetPath("/images/relance-skincare.jpg"),
     coverAlt:
       "Frosted amber glass serum bottle and matte cream ceramic jar on rippled water over warm pale limestone",
     coverAspect: "portrait",
     layoutSpan: "tall",
     gallery: [
       {
-        src: "/images/relance-skincare.jpg",
+        src: assetPath("/images/relance-skincare.jpg"),
         alt: "Frosted serum dropper bottle and ceramic jar in shallow rippled water",
         caption: "Frame 01A — Hero tabletop water ripple setup in morning fill.",
         frameCode: "RLR-01A",
         aspect: "portrait",
       },
       {
-        src: "/images/relance-texture.jpg",
+        src: assetPath("/images/relance-texture.jpg"),
         alt: "Overhead macro of translucent serum drop and matte cream swatch on travertine tile",
         caption: "Frame 02B — Macro texture study with glass pipette.",
         frameCode: "RLR-02B",
@@ -253,14 +255,14 @@ export const PORTFOLIO_PROJECTS: StudioProject[] = [
       "A warm editorial still-life study demonstrating how we document intimate gatherings, table architecture, silk textures, and unhurried afternoon light—ready to be replaced with live wedding & event galleries.",
     editorialNote:
       "Visual tone sample illustrating AVS° STUDIOS' editorial approach to weddings and private events. Real client event stories will populate this archive.",
-    coverImage: "/images/wedding-editorial.jpg",
+    coverImage: assetPath("/images/wedding-editorial.jpg"),
     coverAlt:
       "Crystal coupe glasses, draped ivory silk, dried flowers, and vintage silver 35mm rangefinder camera on sunlit stone table",
     coverAspect: "landscape",
     layoutSpan: "standard",
     gallery: [
       {
-        src: "/images/wedding-editorial.jpg",
+        src: assetPath("/images/wedding-editorial.jpg"),
         alt: "Sunlight hitting coupe glasses, silk linen, dried florals, and 35mm rangefinder",
         caption: "Frame 01A — Still-life mood study for contemporary celebrations.",
         frameCode: "AFT-01A",
@@ -288,21 +290,21 @@ export const PORTFOLIO_PROJECTS: StudioProject[] = [
       "Colour grading, sound design, and pacing happen long before final export. A visual note on the tactile finishing desk behind our films, reels, and commercial edits.",
     editorialNote:
       "Internal studio documentation illustrating post-production craft. Ready to expand with commercial client reels and colour-grading breakdowns.",
-    coverImage: "/images/studio-post-suite.jpg",
+    coverImage: assetPath("/images/studio-post-suite.jpg"),
     coverAlt:
       "Matte black colour grading trackball panel, reference headphones, and aluminum dial on warm oak desk",
     coverAspect: "landscape",
     layoutSpan: "standard",
     gallery: [
       {
-        src: "/images/studio-post-suite.jpg",
+        src: assetPath("/images/studio-post-suite.jpg"),
         alt: "Minimalist sunlit editing and colour grading desk setup",
         caption: "Frame 01A — Tactile colour control and reference monitoring.",
         frameCode: "GRD-01A",
         aspect: "landscape",
       },
       {
-        src: "/images/studio-contact-sheet.jpg",
+        src: assetPath("/images/studio-contact-sheet.jpg"),
         alt: "Production loupe, muted purple and lime colour gels, and 35mm film negatives on linen",
         caption: "Frame 02B — Gel tests and negative inspection notes.",
         frameCode: "GRD-02B",
@@ -332,7 +334,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Product Photography",
       "Commercial Photography",
     ],
-    featuredImage: "/images/yuga-fragrance.jpg",
+    featuredImage: assetPath("/images/yuga-fragrance.jpg"),
     featuredAlt: "Editorial fragrance still life photograph showing studio lighting control",
   },
   {
@@ -349,7 +351,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Promotional Videos",
       "Videography",
     ],
-    featuredImage: "/images/mumbai-local.jpg",
+    featuredImage: assetPath("/images/mumbai-local.jpg"),
     featuredAlt: "Golden dawn light inside an empty commuter train carriage in Mumbai",
   },
   {
@@ -366,7 +368,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Sound Design",
       "Audio Mixing",
     ],
-    featuredImage: "/images/studio-post-suite.jpg",
+    featuredImage: assetPath("/images/studio-post-suite.jpg"),
     featuredAlt: "Color grading trackball panel and studio headphones in sunlit edit suite",
   },
   {
@@ -382,7 +384,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Advertising Creatives",
       "Marketing Visuals",
     ],
-    featuredImage: "/images/studio-contact-sheet.jpg",
+    featuredImage: assetPath("/images/studio-contact-sheet.jpg"),
     featuredAlt: "Loupe magnifier, subtle colour gels, and film negatives on linen studio desk",
   },
   {
@@ -398,7 +400,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Content Ideation",
       "Art Direction",
     ],
-    featuredImage: "/images/relance-skincare.jpg",
+    featuredImage: assetPath("/images/relance-skincare.jpg"),
     featuredAlt: "Minimalist skincare product campaign art direction on pale limestone",
   },
   {
@@ -414,7 +416,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Campaign Production",
       "Commercial Content",
     ],
-    featuredImage: "/images/hero-camera-set.jpg",
+    featuredImage: assetPath("/images/hero-camera-set.jpg"),
     featuredAlt: "Cinema camera rig with prime lens and film rolls on travertine stone",
   },
 ];
@@ -484,7 +486,7 @@ export const INSTAGRAM_GALLERY: InstagramItem[] = [
     id: "ig-01",
     type: "POST",
     frameNo: "IG-01",
-    image: "/images/yuga-fragrance.jpg",
+    image: assetPath("/images/yuga-fragrance.jpg"),
     alt: "YUGA self-initiated fragrance concept still life",
     caption: "YUGA concept — hard afternoon light on smoked glass.",
   },
@@ -492,7 +494,7 @@ export const INSTAGRAM_GALLERY: InstagramItem[] = [
     id: "ig-02",
     type: "REEL",
     frameNo: "IG-02",
-    image: "/images/mumbai-local.jpg",
+    image: assetPath("/images/mumbai-local.jpg"),
     alt: "Mumbai Local dawn carriage visual essay preview",
     caption: "MUMBAI LOCAL — 06:04 AM light study.",
     duration: "00:38",
@@ -501,7 +503,7 @@ export const INSTAGRAM_GALLERY: InstagramItem[] = [
     id: "ig-03",
     type: "POST",
     frameNo: "IG-03",
-    image: "/images/relance-texture.jpg",
+    image: assetPath("/images/relance-texture.jpg"),
     alt: "RELANCE RITUAL skincare texture macro study",
     caption: "Texture tests for RELANCE RITUAL (concept).",
   },
@@ -509,7 +511,7 @@ export const INSTAGRAM_GALLERY: InstagramItem[] = [
     id: "ig-04",
     type: "REEL",
     frameNo: "IG-04",
-    image: "/images/mumbai-rain.jpg",
+    image: assetPath("/images/mumbai-rain.jpg"),
     alt: "Monsoon twilight Mumbai platform viewed through rain-streaked train window",
     caption: "Blue hour notes after the first downpour.",
     duration: "00:24",
@@ -518,7 +520,7 @@ export const INSTAGRAM_GALLERY: InstagramItem[] = [
     id: "ig-05",
     type: "POST",
     frameNo: "IG-05",
-    image: "/images/mumbai-art-deco.jpg",
+    image: assetPath("/images/mumbai-art-deco.jpg"),
     alt: "Curved South Mumbai Art Deco facade corner in afternoon light",
     caption: "Warm plaster & curved steel across South Mumbai.",
   },
@@ -526,7 +528,7 @@ export const INSTAGRAM_GALLERY: InstagramItem[] = [
     id: "ig-06",
     type: "REEL",
     frameNo: "IG-06",
-    image: "/images/studio-contact-sheet.jpg",
+    image: assetPath("/images/studio-contact-sheet.jpg"),
     alt: "Studio colour gels, loupe magnifier, and film negatives on linen",
     caption: "Gels, loops & analog test strips on the table.",
     duration: "00:19",

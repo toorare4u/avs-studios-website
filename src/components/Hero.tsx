@@ -6,6 +6,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { CropMarks } from "@/components/CropMarks";
 import { STUDIO_INFO } from "@/data/studioData";
+import { assetPath } from "@/lib/assetPath";
 
 export function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -155,7 +156,7 @@ export function Hero() {
               className="relative w-full h-full will-change-transform"
             >
               <Image
-                src="/images/hero-camera-set.jpg"
+                src={assetPath("/images/hero-camera-set.jpg")}
                 alt="Matte black cinema camera rig with anamorphic prime lens, electric lime gaffer tape mark, light meter, and 35mm film rolls on warm travertine stone"
                 fill
                 priority

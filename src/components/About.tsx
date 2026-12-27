@@ -4,6 +4,7 @@ import Image from "next/image";
 import { CropMarks } from "@/components/CropMarks";
 import { EditorialReveal } from "@/components/EditorialReveal";
 import { STUDIO_INFO } from "@/data/studioData";
+import { assetPath } from "@/lib/assetPath";
 
 export function About() {
   return (
@@ -73,7 +74,7 @@ export function About() {
               </div>
               <div className="relative aspect-[4/3] overflow-hidden border border-ink/20 bg-paper-alt">
                 <Image
-                  src="/images/studio-contact-sheet.jpg"
+                  src={assetPath("/images/studio-contact-sheet.jpg")}
                   alt="Overhead view of AVS° STUDIOS worktable featuring a matte black loupe, subtle purple and electric lime translucent lighting gels, slate board, and 35mm film negatives on warm linen"
                   fill
                   sizes="(max-width: 1024px) 100vw, 560px"
